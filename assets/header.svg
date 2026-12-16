@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="265" viewBox="0 0 680 200" role="img" aria-labelledby="t d">
+<title id="t">Hi, I'm Tanveer Dalal</title>
+<desc id="d">Data scientist and MSc AI student. Animated banner with a robotic hand, circuit traces and drifting cells.</desc>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.fl{stroke-dasharray:4 6;animation:fl 1.6s linear infinite}
+@keyframes fl{to{stroke-dashoffset:-20}}
+.tp{animation:tp 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tp{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.5)}}
+.cl{animation:cl 7s ease-in-out infinite}
+@keyframes cl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.w1{animation:w 9s linear infinite}
+.w2{animation:w 14s linear infinite reverse}
+@keyframes w{to{transform:translateX(-340px)}}
+.sc{animation:sc 4s ease-in-out infinite}
+@keyframes sc{0%{transform:translateY(0);opacity:0}15%,85%{opacity:.6}100%{transform:translateY(150px);opacity:0}}
+.bar{animation:bar 1.4s ease-out both;transform-box:fill-box;transform-origin:left}
+@keyframes bar{from{transform:scaleX(0)}}
+.cur{animation:cur 1s steps(1) infinite}
+@keyframes cur{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="b"><rect width="680" height="200" rx="12"/></clipPath></defs>
+<rect width="680" height="200" rx="12" fill="#0f0a1f"/>
+<g clip-path="url(#b)">
+<g class="w2"><path d="M0 182 Q85 170 170 182 T340 182 T510 182 T680 182 T850 182 T1020 182 V200 H0Z" fill="#a78bfa" opacity=".35"/></g>
+<g class="w1"><path d="M0 176 Q85 162 170 176 T340 176 T510 176 T680 176 T850 176 T1020 176 V200 H0Z" fill="#22d3ee" opacity=".3"/></g>
+<path class="fl" d="M498 140 H440 V96 H404" fill="none" stroke="#22d3ee" stroke-width="1.5"/>
+<path class="fl" d="M498 156 H456 V128 H424" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+<circle cx="402" cy="96" r="3.5" fill="#22d3ee"/>
+<circle cx="422" cy="128" r="3.5" fill="#a78bfa"/>
+<g fill="#180f33" stroke="#22d3ee" stroke-width="1">
+<rect x="500" y="90" width="15" height="16" rx="5"/><rect x="500" y="74" width="15" height="13" rx="5"/><rect x="500" y="60" width="15" height="11" rx="5"/>
+<rect x="518" y="84" width="15" height="22" rx="5"/><rect x="518" y="64" width="15" height="17" rx="5"/><rect x="518" y="46" width="15" height="15" rx="5"/>
+<rect x="536" y="81" width="15" height="25" rx="5"/><rect x="536" y="58" width="15" height="20" rx="5"/><rect x="536" y="38" width="15" height="17" rx="5"/>
+<rect x="554" y="85" width="15" height="21" rx="5"/><rect x="554" y="65" width="15" height="17" rx="5"/><rect x="554" y="48" width="14" height="14" rx="5"/>
+<g transform="rotate(38 574 140)"><rect x="570" y="112" width="15" height="24" rx="5"/><rect x="570" y="94" width="15" height="15" rx="5"/></g>
+</g>
+<rect x="498" y="110" width="74" height="62" rx="12" fill="#180f33" stroke="#a78bfa" stroke-width="1.2"/>
+<rect x="514" y="172" width="42" height="30" rx="4" fill="#180f33" stroke="#a78bfa" stroke-width="1.2"/>
+<circle cx="535" cy="140" r="12" fill="none" stroke="#f472b6" stroke-width="1.2"/>
+<circle cx="535" cy="140" r="5" fill="#f472b6" class="tp"/>
+<path d="M508 122 H524 M546 122 H562 M508 158 H520 M550 158 H562" stroke="#34265c" stroke-width="2" fill="none"/>
+<g fill="#22d3ee">
+<circle class="tp" cx="505.5" cy="64" r="2.5"/><circle class="tp" cx="525.5" cy="50" r="2.5" style="animation-delay:.4s"/><circle class="tp" cx="543.5" cy="42" r="2.5" style="animation-delay:.8s"/><circle class="tp" cx="561" cy="52" r="2.5" style="animation-delay:1.2s"/>
+</g>
+<rect class="sc" x="490" y="30" width="92" height="1.5" fill="#22d3ee"/>
+<g class="cl"><circle cx="632" cy="62" r="15" fill="none" stroke="#34d399" stroke-width="1.2"/><circle cx="636" cy="58" r="5" fill="#34d399" opacity=".8"/></g>
+<g class="cl" style="animation-delay:-2.5s"><circle cx="654" cy="118" r="10" fill="none" stroke="#fbbf24" stroke-width="1.2"/><circle cx="651" cy="121" r="3.5" fill="#fbbf24" opacity=".8"/></g>
+<g class="cl" style="animation-delay:-4.5s"><circle cx="618" cy="146" r="8" fill="none" stroke="#a78bfa" stroke-width="1.2"/><circle cx="620" cy="144" r="3" fill="#a78bfa" opacity=".8"/></g>
+</g>
+<text x="32" y="78" font-size="30" font-weight="600" fill="#f3eeff">Hi, I'm <tspan fill="#f472b6">Tanveer Dalal</tspan></text>
+<rect class="bar" x="32" y="90" width="84" height="3" rx="1.5" fill="#f472b6"/>
+<text x="32" y="124" font-size="16" fill="#f3eeff"><tspan fill="#22d3ee">&gt; </tspan>Data scientist and MSc AI student<tspan class="cur" fill="#22d3ee">_</tspan></text>
+<text x="32" y="152" font-size="12" fill="#a99bd0">Python  |  PyTorch  |  Edge AI  |  Robotics</text>
+</svg>
